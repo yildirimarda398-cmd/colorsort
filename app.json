@@ -10,10 +10,16 @@
     "ios": {
       "supportsTablet": false,
       "bundleIdentifier": "com.ardayildirim.renksiralama",
-      "buildNumber": "1"
+      "buildNumber": "1",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
-      "package": "com.ardayildirim.renksiralama"
+      "package": "com.ardayildirim.renksiralama",
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "web": {
       "bundler": "metro",
@@ -25,7 +31,12 @@
       "expo-font",
       "expo-web-browser",
       "expo-splash-screen",
-      "expo-audio"
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true
