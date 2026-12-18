@@ -8,7 +8,7 @@
     "scheme": "renksiralama",
     "userInterfaceStyle": "dark",
     "ios": {
-      "supportsTablet": true,
+      "supportsTablet": false,
       "bundleIdentifier": "com.ardayildirim.renksiralama",
       "buildNumber": "1"
     },
@@ -25,7 +25,6 @@
       "expo-font",
       "expo-web-browser",
       "expo-splash-screen",
-      "expo-status-bar",
       "expo-audio"
     ],
     "experiments": {
